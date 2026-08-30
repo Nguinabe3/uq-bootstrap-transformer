@@ -1,0 +1,23 @@
+# Small-scale controlled study (runs on CPU in minutes)
+run_name: synthetic
+dataset: synthetic
+n_steps: 6000
+n_channels: 7
+lookback: 96
+horizon: 24
+patch_len: 16
+stride: 8
+d_model: 64
+n_heads: 8
+n_layers: 2
+d_ff: 128
+dropout: 0.2
+batch_size: 64
+lr: 5.0e-4
+weight_decay: 1.0e-4
+epochs: 20
+patience: 5
+seed: 2021
+alpha: 0.10
+n_boot: 200
+out_dir: runs

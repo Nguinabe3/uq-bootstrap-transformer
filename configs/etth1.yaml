@@ -1,0 +1,24 @@
+# ETTh1 full-protocol config (GPU recommended)
+# Download ETTh1.csv from https://github.com/zhouhaoyi/ETDataset
+run_name: etth1_H96
+dataset: etth1
+data_path: data/ETTh1.csv
+n_channels: 7
+lookback: 336
+horizon: 96
+patch_len: 16
+stride: 8
+d_model: 128
+n_heads: 16
+n_layers: 3
+d_ff: 256
+dropout: 0.2
+batch_size: 128
+lr: 1.0e-4
+weight_decay: 1.0e-4
+epochs: 100
+patience: 10
+seed: 2021
+alpha: 0.10
+n_boot: 200
+out_dir: runs
